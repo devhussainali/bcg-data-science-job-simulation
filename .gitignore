@@ -1,0 +1,11 @@
+.DS_Store
+.ipynb_checkpoints/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+client_data.csv
+price_data.csv
+clean_data_after_eda.csv
+data_for_predictions.csv
